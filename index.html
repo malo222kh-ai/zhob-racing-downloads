@@ -5,8 +5,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101522">
+
   <title>Zhob Racing - Official Website</title>
-  <meta name="description" content="Discover Zhob Racing, an Android street racing game. Explore game features, read the player guide and download the latest version.">
+
+  <meta name="description" content="Discover Zhob Racing, a Pakistan-inspired Android street racing game. Explore gameplay screenshots, read the game guide and download the latest version.">
 
   <style>
     * {
@@ -78,7 +80,7 @@
 
     section {
       padding: 45px 20px;
-      max-width: 900px;
+      max-width: 1000px;
       margin: auto;
       text-align: center;
     }
@@ -112,6 +114,32 @@
       font-size: 14px;
     }
 
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-item {
+      background: #1b2639;
+      padding: 12px;
+      border-radius: 12px;
+      border: 1px solid #303b50;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+
+    .gallery p {
+      color: #ffb52e;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
     .notice {
       color: #c4ccda;
       font-size: 14px;
@@ -132,6 +160,10 @@
       text-decoration: none;
       margin: 8px;
     }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 
@@ -143,11 +175,12 @@
   </header>
 
   <main>
+
     <div class="hero">
       <h1>Welcome to <span>Zhob Racing</span></h1>
 
       <p>
-        Experience exciting street racing, explore the city
+        Experience exciting street racing, explore the highway
         and enjoy the driving adventure on your Android phone.
       </p>
 
@@ -165,30 +198,62 @@
       <h2>Game Features</h2>
 
       <div class="features">
+
         <div class="feature">
           <h3>🏎️ Street Racing</h3>
           <p>Enjoy exciting driving and racing gameplay.</p>
         </div>
 
         <div class="feature">
-          <h3>🌆 Open City</h3>
-          <p>Explore the game's city environment.</p>
+          <h3>🛣️ Highway Driving</h3>
+          <p>Drive through highway traffic and enjoy the road.</p>
         </div>
 
         <div class="feature">
           <h3>📱 Mobile Controls</h3>
-          <p>Play using touchscreen driving controls.</p>
+          <p>Use steering, gas, brake, horn and nitro controls.</p>
         </div>
 
         <div class="feature">
           <h3>📶 Offline Gameplay</h3>
           <p>Play supported gameplay without an internet connection.</p>
         </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Game Screenshots</h2>
+
+      <div class="gallery">
+
+        <div class="gallery-item">
+          <img
+            src="Screenshot_20261130-113103.jpg"
+            alt="Zhob Racing game home screen">
+          <p>Game Home Screen</p>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="Screenshot_20261130-113114.jpg"
+            alt="Zhob Racing M-2 Motorway gameplay">
+          <p>Highway Gameplay</p>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="Screenshot_20261130-113053.jpg"
+            alt="Zhob Racing pause menu">
+          <p>Game Menu</p>
+        </div>
+
       </div>
     </section>
 
     <section>
       <h2>How to Download</h2>
+
       <p>
         1. Tap the Download Game APK button.<br>
         2. Download the APK file.<br>
@@ -212,9 +277,11 @@
          Download Now
       </a>
     </section>
+
   </main>
 
   <footer>
+
     <p>© 2026 Zhob Racing. All rights reserved.</p>
 
     <div>
@@ -225,6 +292,7 @@
       <a href="terms.html">Terms &amp; Conditions</a>
       <a href="https://github.com/malo222kh-ai/zhob-racing-downloads">GitHub</a>
     </div>
+
   </footer>
 
 </body>
