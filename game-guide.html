@@ -4,82 +4,284 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Learn how to play Zhob Racing, understand driving controls, missions and offline gameplay.">
-  <title>Game Guide - Zhob Racing</title>
+  <meta name="theme-color" content="#101522">
+
+  <title>Zhob Racing - Complete Game Guide</title>
+  <meta name="description" content="Explore the complete Zhob Racing game guide. Learn driving controls, missions, offline gameplay and how to download the Android game.">
+
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6351332247896516"
+    crossorigin="anonymous"></script>
 
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
-      padding: 20px;
       font-family: Arial, sans-serif;
       background: #101522;
-      color: white;
+      color: #f4f6fa;
       line-height: 1.8;
     }
 
-    main {
-      max-width: 800px;
-      margin: 30px auto;
-      padding: 25px;
-      background: #1b2639;
-      border-radius: 12px;
+    header {
+      background: linear-gradient(135deg, #17263d, #263b58);
+      padding: 35px 18px;
+      text-align: center;
+      border-bottom: 3px solid #ffb52e;
     }
 
-    h1, h2 { color: #ffb52e; }
-    a { color: #ffb52e; }
+    header h1 {
+      color: #ffb52e;
+      font-size: 30px;
+      margin: 0 0 8px;
+    }
+
+    header p {
+      margin: 0;
+      color: #d5deeb;
+    }
+
+    nav {
+      text-align: center;
+      padding: 14px;
+      background: #192438;
+    }
+
+    nav a {
+      color: #ffb52e;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+
+    main {
+      max-width: 850px;
+      margin: 25px auto;
+      padding: 25px;
+    }
+
+    .intro, .guide-card, .download-card {
+      background: #1b2639;
+      border: 1px solid #31425b;
+      border-radius: 13px;
+      padding: 22px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      color: #ffb52e;
+      font-size: 22px;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 24px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .download-card {
+      text-align: center;
+      border-color: #ffb52e;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: #ffb52e;
+      color: #101522;
+      padding: 13px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .download-btn:hover {
+      background: #ffd078;
+    }
 
     .note {
       background: #26364d;
+      border-left: 4px solid #ffb52e;
       padding: 15px;
-      border-radius: 8px;
+      border-radius: 7px;
+      margin-top: 18px;
+    }
+
+    .ad-container {
+      width: 100%;
+      margin: 28px auto;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    footer {
+      text-align: center;
+      background: #192438;
+      padding: 25px 15px;
+      color: #c7d0dd;
+      margin-top: 30px;
+    }
+
+    footer a {
+      color: #ffb52e;
+      text-decoration: none;
+      margin: 0 8px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 25px;
+      }
+
+      main {
+        padding: 15px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 5px;
+      }
     }
   </style>
 </head>
 
 <body>
+
+<header>
+  <h1>🏁 Zhob Racing</h1>
+  <p>Official Game Guide | Driving • Missions • Offline Gameplay</p>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="#controls">Controls</a>
+  <a href="#missions">Missions</a>
+  <a href="#download">Download</a>
+</nav>
+
 <main>
-  <h1>Zhob Racing - Game Guide</h1>
 
-  <p>Welcome to the Zhob Racing game guide. This page explains the basic gameplay and how to use the driving controls.</p>
+  <section class="intro">
+    <h2>Welcome to Zhob Racing</h2>
+    <p>
+      Welcome to the official Zhob Racing game guide.
+      Discover the driving controls, learn about missions,
+      understand offline gameplay and get help with common issues.
+    </p>
+  </section>
 
-  <h2>1. How to Start the Game</h2>
-  <p>Download the Android APK from our official website and install it on a compatible Android device. Open the game after installation and follow the instructions displayed on screen.</p>
+  <section class="guide-card">
+    <h2>1. How to Start the Game</h2>
+    <p>
+      Download the Android APK from the official website.
+      Install it on a compatible Android device, open the game
+      and follow the instructions displayed on screen.
+    </p>
+  </section>
 
-  <h2>2. Driving Controls</h2>
-  <p>The game uses touchscreen controls. Depending on the control layout in your version, you can use:</p>
-  <ul>
-    <li>Steering controls to turn the car.</li>
-    <li>Accelerator to move forward.</li>
-    <li>Brake to slow down or stop.</li>
-    <li>Nitro for an extra speed boost when available.</li>
-    <li>Horn to sound the car horn.</li>
-  </ul>
+  <section class="guide-card" id="controls">
+    <h2>2. Driving Controls</h2>
+    <p>The game uses touchscreen controls. Depending on your version, you may find:</p>
+    <ul>
+      <li><strong>Steering:</strong> Turn your car left or right.</li>
+      <li><strong>Accelerator:</strong> Move your car forward.</li>
+      <li><strong>Brake:</strong> Slow down or stop.</li>
+      <li><strong>Nitro:</strong> Get an extra speed boost when available.</li>
+      <li><strong>Horn:</strong> Sound your car horn.</li>
+    </ul>
+  </section>
 
-  <h2>3. Missions and Driving</h2>
-  <p>Explore the available driving activities and missions in the game. Follow any on-screen instructions and try to complete the objectives shown in your game.</p>
+  <section class="guide-card" id="missions">
+    <h2>3. Missions and Driving</h2>
+    <p>
+      Explore available driving activities and missions.
+      Follow the on-screen instructions and complete the
+      objectives shown in your game.
+    </p>
+  </section>
 
-  <h2>4. Offline Gameplay</h2>
-  <p>Supported gameplay can be played without an internet connection after installation. Internet access may still be needed for advertisements and online services.</p>
-
-  <h2>5. Troubleshooting</h2>
-  <ul>
-    <li>If the game does not open, restart your device and try again.</li>
-    <li>Make sure your Android device has enough free storage.</li>
-    <li>Check that you installed the APK from the official download page.</li>
-    <li>For advertisements, make sure your internet connection is working.</li>
-  </ul>
-
-  <div class="note">
-    <strong>Note:</strong> Game features and controls may vary depending on the installed version and device.
+  <!-- AdSense In-article Ad -->
+  <div class="ad-container">
+    <ins class="adsbygoogle"
+      style="display:block; text-align:center;"
+      data-ad-layout="in-article"
+      data-ad-format="fluid"
+      data-ad-client="ca-pub-6351332247896516"
+      data-ad-slot="7397258100"></ins>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
   </div>
 
-  <h2>6. Download the Game</h2>
-  <p><a href="https://github.com/malo222kh-ai/zhob-racing-downloads/releases/download/v1.2.4/app-release.apk">Download Zhob Racing APK</a></p>
+  <section class="guide-card">
+    <h2>4. Offline Gameplay</h2>
+    <p>
+      Supported gameplay can be played without an internet
+      connection after installation. Internet access may
+      still be required for advertisements and online services.
+    </p>
+  </section>
 
-  <h2>7. Contact Support</h2>
-  <p>For questions or feedback, visit our <a href="contact.html">Contact Us</a> page.</p>
+  <section class="guide-card">
+    <h2>5. Troubleshooting</h2>
+    <ul>
+      <li>If the game does not open, restart your device.</li>
+      <li>Make sure your device has enough free storage.</li>
+      <li>Check that you installed the APK from the official download page.</li>
+      <li>For advertisements, check your internet connection.</li>
+    </ul>
 
-  <p><a href="index.html">Back to Homepage</a></p>
+    <div class="note">
+      <strong>Note:</strong> Game features and controls may vary
+      depending on the installed version and device.
+    </div>
+  </section>
+
+  <!-- AdSense Multiplex Ad -->
+  <div class="ad-container">
+    <ins class="adsbygoogle"
+      style="display:block"
+      data-ad-format="autorelaxed"
+      data-ad-client="ca-pub-6351332247896516"
+      data-ad-slot="3960702281"></ins>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </div>
+
+  <section class="download-card" id="download">
+    <h2>6. Download Zhob Racing</h2>
+    <p>Get the latest available Android game version.</p>
+    <a class="download-btn"
+      href="https://github.com/malo222kh-ai/zhob-racing-downloads/releases/download/v1.2.4/app-release.apk">
+      Download Game APK
+    </a>
+  </section>
+
+  <section class="guide-card">
+    <h2>7. Contact Support</h2>
+    <p>
+      Have a question or feedback?
+      Visit our <a href="contact.html">Contact Us</a> page.
+    </p>
+  </section>
+
 </main>
+
+<footer>
+  <p>© 2026 Zhob Racing. All Rights Reserved.</p>
+  <p>
+    <a href="index.html">Home</a> |
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="contact.html">Contact</a>
+  </p>
+</footer>
+
 </body>
 </html>
