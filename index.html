@@ -4,166 +4,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101522">
 
-  <title>Zhob Racing - Official Website</title>
+  <title>Zhob Racing - Official Game Website</title>
+  <meta name="description" content="Download Zhob Racing, an exciting Android street racing and highway driving game. Enjoy offline gameplay.">
 
-  <meta name="description" content="Discover Zhob Racing, a Pakistan-inspired Android street racing game. Explore gameplay screenshots, read the game guide and download the latest version.">
-
-  <!-- Google AdSense Verification Code -->
-  <script async
-    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6351332247896516"
-    crossorigin="anonymous"></script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6351332247896516"
+       crossorigin="anonymous"></script>
 
   <style>
     * {
+      box-sizing: border-box;
       margin: 0;
       padding: 0;
-      box-sizing: border-box;
     }
 
     body {
       font-family: Arial, sans-serif;
-      background: #101522;
+      background: #101820;
       color: white;
       line-height: 1.6;
     }
 
     header {
-      padding: 20px;
+      background: #080d12;
+      padding: 22px 15px;
       text-align: center;
-      background: #171f30;
-      border-bottom: 1px solid #303b50;
+      border-bottom: 2px solid #ff9800;
     }
 
-    header h2 {
-      color: #ffb52e;
-      font-size: 25px;
+    header h1 {
+      color: #ff9800;
+      font-size: 30px;
+    }
+
+    header p {
+      color: #ccc;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1000px;
+      margin: auto;
     }
 
     .hero {
       text-align: center;
-      padding: 75px 20px;
-      background: linear-gradient(145deg, #172b48, #101522);
+      padding: 55px 15px;
     }
 
-    .hero h1 {
-      font-size: 38px;
+    .hero h2 {
+      font-size: 34px;
       margin-bottom: 15px;
     }
 
-    .hero h1 span {
-      color: #ffb52e;
-    }
-
     .hero p {
-      color: #d0d6e2;
-      max-width: 550px;
-      margin: 0 auto 25px;
+      color: #ddd;
+      margin-bottom: 25px;
     }
 
     .download {
       display: inline-block;
-      background: #ffb52e;
-      color: #111827;
-      padding: 15px 30px;
-      border-radius: 9px;
+      background: #ff9800;
+      color: #111;
+      padding: 14px 25px;
+      border-radius: 8px;
       text-decoration: none;
       font-weight: bold;
-      font-size: 17px;
+      margin: 8px;
     }
 
     .download:hover {
-      background: #ffc85c;
+      background: #ffc04d;
     }
 
     .version {
-      margin-top: 15px;
-      color: #aeb9ca;
+      color: #bbb;
       font-size: 14px;
+      margin-top: 12px;
     }
 
     section {
-      padding: 45px 20px;
-      max-width: 1000px;
-      margin: auto;
-      text-align: center;
+      padding: 35px 0;
     }
 
     section h2 {
-      color: #ffb52e;
-      margin-bottom: 20px;
-      font-size: 27px;
+      text-align: center;
+      color: #ff9800;
+      margin-bottom: 25px;
     }
 
     .features {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 15px;
     }
 
     .feature {
-      background: #1b2639;
+      background: #1c2935;
       padding: 22px;
-      border-radius: 12px;
-      border: 1px solid #303b50;
+      border-radius: 10px;
+      text-align: center;
     }
 
     .feature h3 {
-      margin-bottom: 8px;
-      color: #ffb52e;
+      color: #ff9800;
+      margin-bottom: 10px;
     }
 
-    .feature p {
-      color: #c4ccda;
-      font-size: 14px;
-    }
-
-    .gallery {
+    .screenshots {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
     }
 
-    .gallery-item {
-      background: #1b2639;
-      padding: 12px;
-      border-radius: 12px;
-      border: 1px solid #303b50;
-    }
-
-    .gallery img {
+    .screenshots img {
       width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 8px;
+      border-radius: 10px;
+      border: 2px solid #344454;
     }
 
-    .gallery p {
-      color: #ffb52e;
-      margin-top: 10px;
-      font-weight: bold;
+    .screenshots p {
+      text-align: center;
+      color: #ddd;
+      margin-top: 8px;
     }
 
-    .notice {
-      color: #c4ccda;
-      font-size: 14px;
-      margin-top: 15px;
+    .guide {
+      background: #1c2935;
+      padding: 22px;
+      border-radius: 10px;
+    }
+
+    .guide ol {
+      padding-left: 22px;
+    }
+
+    .guide li {
+      margin: 10px 0;
+    }
+
+    .ready {
+      text-align: center;
+      padding: 35px 15px;
     }
 
     footer {
-      background: #171f30;
+      background: #080d12;
       text-align: center;
-      padding: 25px 15px;
-      color: #aeb9ca;
-      font-size: 14px;
+      padding: 25px 12px;
+      margin-top: 25px;
+      border-top: 2px solid #ff9800;
+    }
+
+    footer p {
+      color: #aaa;
+      margin-bottom: 15px;
     }
 
     footer a {
-      display: inline-block;
-      color: #ffb52e;
+      color: #ff9800;
       text-decoration: none;
-      margin: 8px;
+      margin: 6px 9px;
+      display: inline-block;
     }
 
     footer a:hover {
@@ -175,14 +178,14 @@
 <body>
 
   <header>
-    <h2>🏎️ ZHOB RACING</h2>
+    <h1>🏎️ ZHOB RACING</h1>
     <p>Official Game Website</p>
   </header>
 
-  <main>
+  <main class="container">
 
     <div class="hero">
-      <h1>Welcome to <span>Zhob Racing</span></h1>
+      <h2>Welcome to Zhob Racing</h2>
 
       <p>
         Experience exciting street racing, explore the highway
@@ -191,7 +194,7 @@
 
       <a class="download"
          href="https://github.com/malo222kh-ai/zhob-racing-downloads/releases/download/v1.2.4/app-release.apk">
-         ⬇ Download Game APK
+        ⬇ Download Game APK
       </a>
 
       <div class="version">
@@ -230,21 +233,21 @@
     <section>
       <h2>Game Screenshots</h2>
 
-      <div class="gallery">
+      <div class="screenshots">
 
-        <div class="gallery-item">
+        <div>
           <img src="Screenshot_20261130-113103.jpg"
                alt="Zhob Racing game home screen">
           <p>Game Home Screen</p>
         </div>
 
-        <div class="gallery-item">
+        <div>
           <img src="Screenshot_20261130-113114.jpg"
                alt="Zhob Racing M-2 Motorway gameplay">
           <p>Highway Gameplay</p>
         </div>
 
-        <div class="gallery-item">
+        <div>
           <img src="Screenshot_20261130-113053.jpg"
                alt="Zhob Racing pause menu">
           <p>Game Menu</p>
@@ -256,43 +259,46 @@
     <section>
       <h2>How to Download</h2>
 
-      <p>
-        1. Tap the Download Game APK button.<br>
-        2. Download the APK file.<br>
-        3. Open the downloaded file on your Android phone.<br>
-        4. Follow Android's installation instructions.
-      </p>
+      <div class="guide">
+        <ol>
+          <li>Tap the Download Game APK button.</li>
+          <li>Download the APK file.</li>
+          <li>Open the downloaded file on your Android phone.</li>
+          <li>Follow Android's installation instructions.</li>
+        </ol>
 
-      <p class="notice">
-        Android may ask you to confirm installation of an app
-        downloaded from your browser.
-      </p>
+        <p style="margin-top:15px; color:#bbb;">
+          Android may ask you to confirm installation of an app
+          downloaded from your browser.
+        </p>
+      </div>
     </section>
 
-    <section>
+    <div class="ready">
       <h2>Ready to Drive?</h2>
+
       <p>Download Zhob Racing and start your driving adventure!</p>
-      <br>
 
       <a class="download"
          href="https://github.com/malo222kh-ai/zhob-racing-downloads/releases/download/v1.2.4/app-release.apk">
-         Download Now
+        Download Now
       </a>
-    </section>
+    </div>
 
   </main>
 
   <footer>
     <p>© 2026 Zhob Racing. All rights reserved.</p>
 
-    <div>
-      <a href="about.html">About Us</a>
-      <a href="contact.html">Contact Us</a>
-      <a href="game-guide.html">Game Guide</a>
-      <a href="https://real-street-racing-game.vercel.app/privacy.html">Privacy Policy</a>
-      <a href="terms.html">Terms &amp; Conditions</a>
-      <a href="https://github.com/malo222kh-ai/zhob-racing-downloads">GitHub</a>
-    </div>
+    <a href="https://zhob-racing-official.vercel.app/about.html">About Us</a>
+
+    <a href="https://zhob-racing-official.vercel.app/contact.html">Contact Us</a>
+
+    <a href="https://zhob-racing-official.vercel.app/game-guide.html">Game Guide</a>
+
+    <a href="https://real-street-racing-game.vercel.app/privacy.html">Privacy Policy</a>
+
+    <a href="https://zhob-racing-official.vercel.app/terms.html">Terms &amp; Conditions</a>
   </footer>
 
 </body>
